@@ -1,0 +1,6 @@
+{
+  "name": "NeuroAR",
+  "description": "An interactive full-stack 3D Augmented Reality brain and cognitive function visualizer letting students map and explore neural pathways in real-time.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

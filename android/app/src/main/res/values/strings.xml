@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">NeuroAR</string>
+    <string name="title_activity_main">NeuroAR</string>
+    <string name="package_name">com.yourname.neuroa</string>
+    <string name="custom_url_scheme">com.yourname.neuroa</string>
+</resources>
